@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Travel Vista V2</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#fff,#fff8f0,#ffd6e7);color:#333}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:15px 6%;background:rgba(255,255,255,.75);backdrop-filter:blur(12px);z-index:1000}
+nav a{text-decoration:none;color:#333;margin:0 10px}
+.logo{font-size:30px;font-weight:700;color:#ff6fa8}
+.hero{height:100vh;background:linear-gradient(rgba(255,214,231,.35),rgba(255,248,240,.55)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h1{font-size:4rem}
+.btn{padding:12px 24px;border:none;border-radius:30px;background:linear-gradient(45deg,#f8c8dc,#ffe8a3);cursor:pointer}
+section{padding:90px 6%}
+h2{text-align:center;color:#ff6fa8;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.6);backdrop-filter:blur(10px);border-radius:25px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.12);transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:220px;object-fit:cover}
+.p{padding:15px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:20px;transition:.3s}
+.gallery img:hover{transform:scale(1.05)}
+footer{text-align:center;padding:30px;background:#ffd6e7}
+@media(max-width:768px){.hero h1{font-size:2.4rem}nav .links{display:none}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">Travel Vista</div>
+<div class="links">
+<a href="#destinations">Destinations</a>
+<a href="#packages">Packages</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Discover Your Next Adventure</h1>
+<p>Luxury journeys around the world.</p><br>
+<button class="btn" onclick="bookNow()">Book Now</button>
+</div>
+</section>
+
+<section id="destinations">
+<h2>Popular Destinations</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Bali</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Maldives</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Paris</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Dubai</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Tokyo</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=900&q=80"><div class="p"><h3>Switzerland</h3><button class="btn" onclick="bookNow()">Book</button></div></div>
+</div>
+</section>
+
+<section id="packages">
+<h2>Packages</h2>
+<div class="grid">
+<div class="card"><div class="p"><h3>Starter</h3><p>5 Days • $999</p><button class="btn" onclick="bookNow()">Book Package</button></div></div>
+<div class="card"><div class="p"><h3>Premium</h3><p>10 Days • $2499</p><button class="btn" onclick="bookNow()">Book Package</button></div></div>
+<div class="card"><div class="p"><h3>Elite</h3><p>7 Days • $1499</p><button class="btn" onclick="bookNow()">Book Package</button></div></div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Travel Gallery</h2>
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80">
+<img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=900&q=80">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80">
+<img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80">
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div style="max-width:600px;margin:auto">
+<input style="width:100%;padding:12px;margin:8px 0" placeholder="Name">
+<input style="width:100%;padding:12px;margin:8px 0" placeholder="Email">
+<textarea style="width:100%;padding:12px;height:120px"></textarea><br><br>
+<button class="btn" onclick="alert('Message Sent Successfully!')">Send Message</button>
+</div>
+</section>
+
+<footer>© 2026 Travel Vista</footer>
+<script>
+function bookNow(){alert('Package Booked Successfully!')}
+</script>
+</body>
+</html>
